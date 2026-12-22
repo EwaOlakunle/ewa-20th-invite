@@ -1636,13 +1636,7 @@ const handleToggleChecklist = async (itemKey) => {
                 Wishlist
               </a>
             )}
-            <button
-              onClick={() => { setTopicsDraft(topics.join("\n")); setShowHostModal(true); }}
-              className="inline-flex items-center gap-1 hover:text-[#1F1B1D] transition"
-            >
-              <Settings className="w-3 h-3" />
-              <span>Host Settings</span>
-            </button>
+            
           </div>
         </footer>
       </div>
