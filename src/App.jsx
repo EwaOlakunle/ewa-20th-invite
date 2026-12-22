@@ -128,9 +128,9 @@ const DEFAULT_CASUAL_TOPICS = [
 
 
 const DEFAULT_ASSETS = {
-  photo1: "images/bday.JPEG",
+  photo1: "images/bday.jpg",
   photo2: "images/fireee.jpg",
-  photo3: "images/boots.JPG",
+  photo3: "images/boots.jpg",
   grat01: "/images/grat01.jpg",
   grat02: "/images/grat02.jpg",
   grat03: "/images/grat03.jpg",
