@@ -24,13 +24,13 @@ import {
 
 
 const STORAGE_KEYS = {
-  EVENT: "ewa20_editorial_event_v10",
+  EVENT: "ewa20_editorial_event_v11",
   GRATITUDE: "ewa20_editorial_gratitude_v16",
   MEMORY: "ewa20_editorial_memory_v6",
   TOPICS: "ewa20_editorial_topics_v7",
   RSVPS: "ewa20_editorial_rsvps_v7",
   CHECKLIST: "ewa20_editorial_checklist_v6",
-  ASSETS: "ewa20_editorial_assets_v9",
+  ASSETS: "ewa20_editorial_assets_v11",
   ONE_WORDS: "ewa20_editorial_onewords_v6",
   BIO_FACTS: "ewa20_editorial_biofacts_v6"
 };
@@ -45,6 +45,7 @@ const DEFAULT_EVENT = {
   isoEnd: "20270117T000000",
   venue: "Tecumseh, ON",
   venueNote: "Suite details sent after RSVP",
+  theme: "Princess Diaries",
   dressCode: "Cocktail / Party Glam. Come dressed to impress and looking your absolute best! Feel free to wear any color you love, just please reserve white, cream, and ivory for the birthday girl.",
   wishlistUrl: "https://giftful.com/wishlists/X8B0Pef59VeFcAUK8Z8i",
   inviteCode: "",
@@ -687,7 +688,7 @@ const handleToggleChecklist = async (itemKey) => {
               {eventData.fullName}’s {eventData.age}th
             </h1>
             <p className="text-xs text-[#5E4D53] mt-2">
-              {eventData.inviteCode ? "Enter your private invite code to unseal" : "Tap the seal to open your invitation"}
+              {eventData.inviteCode ? "Enter your private invite code to unseal" : "Me 20? Shut Up! "}
             </p>
 
             <form
@@ -1308,6 +1309,21 @@ const handleToggleChecklist = async (itemKey) => {
                       <p className="text-xs text-[#5E4D53]">{eventData.venueNote}</p>
                     </div>
                   </div>
+
+                  <div className="bg-[#FAF7F4] border border-[#E5D7DC] rounded-2xl p-4 flex items-start gap-3">
+  <div className="w-9 h-9 rounded-xl bg-white border border-[#E5D7DC] flex items-center justify-center shrink-0">
+    <Crown className="w-4 h-4 text-[#C89D6C]" />
+  </div>
+  <div>
+    <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8C6D78]" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+      The Theme
+    </p>
+    <p className="text-xs font-medium text-[#1F1B1D] mt-0.5 leading-relaxed">
+      Princess Diaries
+    </p>
+  </div>
+</div>
+
 
                   <div className="bg-[#FAF7F4] border border-[#E5D7DC] rounded-2xl p-4 flex items-start gap-3">
                     <div className="w-9 h-9 rounded-xl bg-white border border-[#E5D7DC] flex items-center justify-center shrink-0">
