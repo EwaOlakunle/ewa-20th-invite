@@ -1115,7 +1115,7 @@ const handleToggleChecklist = async (itemKey) => {
                   Guest Prep
                 </p>
                 <h1 className="text-2xl sm:text-4xl font-extrabold uppercase tracking-tight text-[#1F1B1D]" style={{ fontFamily: "'Syne', sans-serif" }}>
-                  Before January 19
+                  Before January 16
                 </h1>
               </div>
               <button
